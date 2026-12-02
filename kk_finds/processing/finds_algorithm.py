@@ -62,6 +62,7 @@ STYLE = {"plants": ("circle", "#2e8b57"), "fungi": ("circle", "#a0522d"), "birds
 
 
 def _fields(spec):
+    # у строк длина 0 — без ограничения: латинские названия с синонимами в ареалах КК до 390 знаков
     fields = QgsFields()
     for name, typ, length, prec in spec:
         f = QgsField(name, typ)
@@ -74,15 +75,15 @@ def _fields(spec):
 
 
 T = QMetaType.Type
-FIND_FIELDS = [("source", T.QString, 12, None), ("id", T.QString, 20, None), ("lat_name", T.QString, 120, None),
-               ("ru_name", T.QString, 160, None), ("group", T.QString, 16, None), ("kk_cat", T.QString, 60, None),
-               ("rf_cat", T.QString, 60, None), ("date", T.QString, 10, None), ("acc_m", T.Double, 12, 0),
-               ("obscured", T.Bool, 0, None), ("uch", T.QString, 40, None), ("dist_m", T.Double, 12, 0),
-               ("note", T.QString, 120, None), ("url", T.QString, 120, None)]
-RANGE_FIELDS = [("kind", T.QString, 8, None), ("n", T.QString, 8, None), ("lat_name", T.QString, 160, None),
-                ("ru_name", T.QString, 160, None), ("taxon_class", T.QString, 80, None),
-                ("kk2017", T.QString, 30, None), ("kk_cat", T.QString, 60, None), ("rf_cat", T.QString, 60, None),
-                ("name", T.QString, 160, None), ("rng_type", T.QString, 80, None), ("uch", T.QString, 120, None),
+FIND_FIELDS = [("source", T.QString, 0, None), ("id", T.QString, 0, None), ("lat_name", T.QString, 0, None),
+               ("ru_name", T.QString, 0, None), ("group", T.QString, 0, None), ("kk_cat", T.QString, 0, None),
+               ("rf_cat", T.QString, 0, None), ("date", T.QString, 0, None), ("acc_m", T.Double, 12, 0),
+               ("obscured", T.Bool, 0, None), ("uch", T.QString, 0, None), ("dist_m", T.Double, 12, 0),
+               ("note", T.QString, 0, None), ("url", T.QString, 0, None)]
+RANGE_FIELDS = [("kind", T.QString, 0, None), ("n", T.QString, 0, None), ("lat_name", T.QString, 0, None),
+                ("ru_name", T.QString, 0, None), ("taxon_class", T.QString, 0, None),
+                ("kk2017", T.QString, 0, None), ("kk_cat", T.QString, 0, None), ("rf_cat", T.QString, 0, None),
+                ("name", T.QString, 0, None), ("rng_type", T.QString, 0, None), ("uch", T.QString, 0, None),
                 ("dist_m", T.Double, 12, 0)]
 
 
@@ -476,8 +477,8 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
                         "kk_cat": kk["cat"] if kk else None, "rf_cat": rf["cat"] if rf else None}
                 for name, *_ in RANGE_FIELDS:
                     out[name] = vals[name] if name in vals else f[name]
-                rsink.addFeature(out, QgsFeatureSink.Flag.FastInsert)
-                nr += 1
+                if rsink.addFeature(out, QgsFeatureSink.Flag.FastInsert):
+                    nr += 1
             feedback.pushInfo(self.tr("Контуров ареалов КК: {}.").format(nr))
             if context.willLoadLayerOnCompletion(rdest):
                 self._on_load(context, rdest, self.tr("Ареалы видов Красной книги КК"), 1,

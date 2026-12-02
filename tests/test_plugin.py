@@ -259,6 +259,14 @@ class AlgorithmTest(unittest.TestCase):
         reopened = QgsVectorLayer(path, "Находки", "ogr")
         self.assertEqual(reopened.renderer().classAttribute(), "group")      # стиль из GeoPackage
 
+    def test_long_range_names_written(self):
+        """Длинные названия и статусы ареалов КК (до 390 знаков) пишутся целиком: в QGIS 4 поле с длиной их отбрасывало."""
+        for dest in ("memory:", os.path.join(OUT, "ареалы.gpkg")):
+            res = self.run_alg(RANGES=dest)
+            lyr = res["RANGES"] if not isinstance(res["RANGES"], str) else QgsVectorLayer(res["RANGES"], "r", "ogr")
+            longest = max(len(f["kk2017"] or "") for f in lyr.getFeatures())
+            self.assertGreater(longest, 30, dest)
+
     def test_ranges_style_colors(self):
         """Ареалы — зеленые/оранжевые контуры без заливки (#rrggbbaa Qt читал как #aarrggbb, заливка копилась)."""
         lyr = QgsVectorLayer("Polygon?crs=EPSG:4326&field=kind:string", "a", "memory")
