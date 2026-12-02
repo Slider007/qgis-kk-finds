@@ -1,0 +1,8 @@
+# Открытые идентификаторы наборов данных GBIF (datasetKey) в образцах ответов — не секреты
+[extend]
+useDefault = true
+
+[allowlist]
+description = "GBIF datasetKey в tests/data"
+regexTarget = "line"
+regexes = ['''"datasetKey": "[0-9a-f-]{36}"''']

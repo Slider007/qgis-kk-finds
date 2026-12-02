@@ -1,0 +1,925 @@
+{
+"total_results": 40,
+"results": [
+{
+"id": 10701742,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.874901562,
+43.5272073338
+]
+},
+"positional_accuracy": 8,
+"public_positional_accuracy": 8,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-04-08",
+"uri": "https://www.inaturalist.org/observations/10701742",
+"taxon": {
+"name": "Prunus laurocerasus",
+"preferred_common_name": "Лавровишня",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 11583239,
+"geojson": {
+"type": "Point",
+"coordinates": [
+40.0257555958,
+43.4880268765
+]
+},
+"positional_accuracy": 48,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2017-09-12",
+"uri": "https://www.inaturalist.org/observations/11583239",
+"taxon": {
+"name": "Bufo verrucosissimus",
+"preferred_common_name": "Кавказская жаба",
+"iconic_taxon_name": "Amphibia",
+"rank": "species"
+}
+},
+{
+"id": 12444487,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9420139566,
+43.4417032823
+]
+},
+"positional_accuracy": 10,
+"public_positional_accuracy": 10,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-14",
+"uri": "https://www.inaturalist.org/observations/12444487",
+"taxon": {
+"name": "Angiospermae",
+"preferred_common_name": "Цветковые растения",
+"iconic_taxon_name": "Plantae",
+"rank": "subphylum"
+}
+},
+{
+"id": 12766671,
+"geojson": {
+"type": "Point",
+"coordinates": [
+40.00554189,
+43.51917113
+]
+},
+"positional_accuracy": 11,
+"public_positional_accuracy": 11,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": "open",
+"observed_on": "2018-05-24",
+"uri": "https://www.inaturalist.org/observations/12766671",
+"taxon": {
+"name": "Zygaena carniolica",
+"preferred_common_name": "Пестрянка глазчатая",
+"iconic_taxon_name": "Insecta",
+"rank": "species"
+}
+},
+{
+"id": 12827449,
+"geojson": {
+"type": "Point",
+"coordinates": [
+40.00364124,
+43.5193299
+]
+},
+"positional_accuracy": 11,
+"public_positional_accuracy": 11,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-26",
+"uri": "https://www.inaturalist.org/observations/12827449",
+"taxon": {
+"name": "Cotinus coggygria",
+"preferred_common_name": "Скумпия кожевенная",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12887040,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.88065,
+43.5461583333
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-23",
+"uri": "https://www.inaturalist.org/observations/12887040",
+"taxon": {
+"name": "Halyomorpha halys",
+"preferred_common_name": "Коричневый мраморный щитник",
+"iconic_taxon_name": "Insecta",
+"rank": "species"
+}
+},
+{
+"id": 12887119,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.995105,
+43.5171083333
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12887119",
+"taxon": {
+"name": "Lysimachia arvensis",
+"preferred_common_name": "Очный цвет полевой",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12887123,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9950833333,
+43.51715
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12887123",
+"taxon": {
+"name": "Cichorium intybus",
+"preferred_common_name": "Цикорий обыкновенный",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12887145,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9963416667,
+43.517025
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12887145",
+"taxon": {
+"name": "Phedimus stolonifer",
+"preferred_common_name": "Очиток побегоносный",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12887746,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9633331299,
+43.5536117554
+]
+},
+"positional_accuracy": null,
+"public_positional_accuracy": null,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12887746",
+"taxon": {
+"name": "Asplenium scolopendrium",
+"preferred_common_name": "Листовик обыкновенный",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12887814,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9633331299,
+43.5536117554
+]
+},
+"positional_accuracy": null,
+"public_positional_accuracy": null,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12887814",
+"taxon": {
+"name": "Asplenium scolopendrium scolopendrium",
+"preferred_common_name": null,
+"iconic_taxon_name": "Plantae",
+"rank": "subspecies"
+}
+},
+{
+"id": 12887827,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9633331299,
+43.5536117554
+]
+},
+"positional_accuracy": null,
+"public_positional_accuracy": null,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12887827",
+"taxon": {
+"name": "Geranium gracile",
+"preferred_common_name": "Герань стройная",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12921307,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.879125,
+43.5452383333
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": "open",
+"observed_on": "2018-05-23",
+"uri": "https://www.inaturalist.org/observations/12921307",
+"taxon": {
+"name": "Caucasicola raddei",
+"preferred_common_name": "Башенка красивая",
+"iconic_taxon_name": "Mollusca",
+"rank": "species"
+}
+},
+{
+"id": 12921313,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.879155,
+43.54557
+]
+},
+"positional_accuracy": 10,
+"public_positional_accuracy": 10,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-23",
+"uri": "https://www.inaturalist.org/observations/12921313",
+"taxon": {
+"name": "Cercopis",
+"preferred_common_name": "Церкописы",
+"iconic_taxon_name": "Insecta",
+"rank": "genus"
+}
+},
+{
+"id": 12921404,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.8790966667,
+43.5452216667
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": "open",
+"observed_on": "2018-05-23",
+"uri": "https://www.inaturalist.org/observations/12921404",
+"taxon": {
+"name": "Tilia dasystyla caucasica",
+"preferred_common_name": "Липа бегониелистная",
+"iconic_taxon_name": "Plantae",
+"rank": "subspecies"
+}
+},
+{
+"id": 12921414,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.879155,
+43.54557
+]
+},
+"positional_accuracy": 10,
+"public_positional_accuracy": 10,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-23",
+"uri": "https://www.inaturalist.org/observations/12921414",
+"taxon": {
+"name": "Symphytum grandiflorum",
+"preferred_common_name": "Окопник крупноцветковый",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12921492,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.8789666667,
+43.545455
+]
+},
+"positional_accuracy": 10,
+"public_positional_accuracy": 10,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": "open",
+"observed_on": "2018-05-23",
+"uri": "https://www.inaturalist.org/observations/12921492",
+"taxon": {
+"name": "Acer campestre",
+"preferred_common_name": "Клён полевой",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12921608,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9963716667,
+43.5177083333
+]
+},
+"positional_accuracy": 10,
+"public_positional_accuracy": 10,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12921608",
+"taxon": {
+"name": "Sonchus oleraceus",
+"preferred_common_name": "Осот огородный",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 12922131,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9942633333,
+43.5173916667
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-05-22",
+"uri": "https://www.inaturalist.org/observations/12922131",
+"taxon": {
+"name": "Hordeum murinum leporinum",
+"preferred_common_name": "Ячмень заячий",
+"iconic_taxon_name": "Plantae",
+"rank": "subspecies"
+}
+},
+{
+"id": 13136512,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.907769356,
+43.4479199723
+]
+},
+"positional_accuracy": 10,
+"public_positional_accuracy": 10,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": "open",
+"observed_on": "2018-06-05",
+"uri": "https://www.inaturalist.org/observations/13136512",
+"taxon": {
+"name": "Feijoa sellowiana",
+"preferred_common_name": "Фейхоа",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 13145111,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9080313743,
+43.4469337156
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": "open",
+"observed_on": "2018-06-05",
+"uri": "https://www.inaturalist.org/observations/13145111",
+"taxon": {
+"name": "Cornus mas",
+"preferred_common_name": "Кизил обыкновенный",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 13199489,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.8942127812,
+43.4957688231
+]
+},
+"positional_accuracy": 4,
+"public_positional_accuracy": 4,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-06-07",
+"uri": "https://www.inaturalist.org/observations/13199489",
+"taxon": {
+"name": "Cichorium intybus",
+"preferred_common_name": "Цикорий обыкновенный",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 13256142,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9808841876,
+43.4498855734
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2018-06-09",
+"uri": "https://www.inaturalist.org/observations/13256142",
+"taxon": {
+"name": "Magnoliopsida",
+"preferred_common_name": "Двудольные",
+"iconic_taxon_name": "Plantae",
+"rank": "class"
+}
+},
+{
+"id": 13601792,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.91602925,
+43.44227217
+]
+},
+"positional_accuracy": 7,
+"public_positional_accuracy": 7,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-06-20",
+"uri": "https://www.inaturalist.org/observations/13601792",
+"taxon": {
+"name": "Datura wrightii",
+"preferred_common_name": "Дурман Райта",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 14410835,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9798870832,
+43.4836719497
+]
+},
+"positional_accuracy": 44,
+"public_positional_accuracy": 44,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-07-16",
+"uri": "https://www.inaturalist.org/observations/14410835",
+"taxon": {
+"name": "Animalia",
+"preferred_common_name": "Животные",
+"iconic_taxon_name": "Animalia",
+"rank": "kingdom"
+}
+},
+{
+"id": 19008669,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.8763375328,
+43.5301793173
+]
+},
+"positional_accuracy": 61,
+"public_positional_accuracy": 61,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2016-07-30",
+"uri": "https://www.inaturalist.org/observations/19008669",
+"taxon": {
+"name": "Hierodula transcaucasica",
+"preferred_common_name": "Закавказский древесный богомол",
+"iconic_taxon_name": "Insecta",
+"rank": "species"
+}
+},
+{
+"id": 19083245,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.8969333333,
+43.4716383333
+]
+},
+"positional_accuracy": 5,
+"public_positional_accuracy": 5,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2018-12-12",
+"uri": "https://www.inaturalist.org/observations/19083245",
+"taxon": {
+"name": "Melaleuca",
+"preferred_common_name": "Мелалеука",
+"iconic_taxon_name": "Plantae",
+"rank": "genus"
+}
+},
+{
+"id": 19253503,
+"geojson": {
+"coordinates": [
+39.9995939111,
+43.4976145898
+],
+"type": "Point"
+},
+"positional_accuracy": 56,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2017-12-23",
+"uri": "https://www.inaturalist.org/observations/19253503",
+"taxon": {
+"name": "Homo sapiens",
+"preferred_common_name": "Человек разумный",
+"iconic_taxon_name": "Mammalia",
+"rank": "species"
+}
+},
+{
+"id": 19669584,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9900969465,
+43.4283525234
+]
+},
+"positional_accuracy": 5029,
+"public_positional_accuracy": 5029,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2010-09-14",
+"uri": "https://www.inaturalist.org/observations/19669584",
+"taxon": {
+"name": "Passiflora caerulea",
+"preferred_common_name": "Страстоцвет голубой",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 19903142,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.991667,
+43.494444
+]
+},
+"positional_accuracy": 500,
+"public_positional_accuracy": 500,
+"obscured": false,
+"geoprivacy": null,
+"taxon_geoprivacy": null,
+"observed_on": "2008-09-10",
+"uri": "https://www.inaturalist.org/observations/19903142",
+"taxon": {
+"name": "Pteridium tauricum",
+"preferred_common_name": "Орляк крымский",
+"iconic_taxon_name": "Plantae",
+"rank": "species"
+}
+},
+{
+"id": 414385288,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9449542588,
+43.4475088434
+]
+},
+"positional_accuracy": 4,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-11-01",
+"uri": "https://www.inaturalist.org/observations/414385288",
+"taxon": {
+"name": "Homo sapiens",
+"preferred_common_name": "Человек разумный",
+"iconic_taxon_name": "Mammalia",
+"rank": "species"
+}
+},
+{
+"id": 407473553,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9175854914,
+43.4549102901
+]
+},
+"positional_accuracy": 7547,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2025-10-25",
+"uri": "https://www.inaturalist.org/observations/407473553",
+"taxon": {
+"name": "Himantura uarnak",
+"preferred_common_name": "Кольчатый хвостокол",
+"iconic_taxon_name": "Animalia",
+"rank": "species"
+}
+},
+{
+"id": 406162711,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.940109405,
+43.4384997907
+]
+},
+"positional_accuracy": 244,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2018-03-11",
+"uri": "https://www.inaturalist.org/observations/406162711",
+"taxon": {
+"name": "Puffinus yelkouan",
+"preferred_common_name": "Левантский буревестник",
+"iconic_taxon_name": "Aves",
+"rank": "species"
+}
+},
+{
+"id": 403810750,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9138840272,
+43.433843993
+]
+},
+"positional_accuracy": null,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-09-27",
+"uri": "https://www.inaturalist.org/observations/403810750",
+"taxon": {
+"name": "Darevskia praticola pontica",
+"preferred_common_name": "Понтийская ящерица",
+"iconic_taxon_name": "Reptilia",
+"rank": "subspecies"
+}
+},
+{
+"id": 394642662,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9321866391,
+43.5120141421
+]
+},
+"positional_accuracy": 189,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-08-26",
+"uri": "https://www.inaturalist.org/observations/394642662",
+"taxon": {
+"name": "Homo sapiens",
+"preferred_common_name": "Человек разумный",
+"iconic_taxon_name": "Mammalia",
+"rank": "species"
+}
+},
+{
+"id": 379349460,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9133566727,
+43.5429076198
+]
+},
+"positional_accuracy": 12,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-07-07",
+"uri": "https://www.inaturalist.org/observations/379349460",
+"taxon": {
+"name": "Bufo verrucosissimus",
+"preferred_common_name": "Кавказская жаба",
+"iconic_taxon_name": "Amphibia",
+"rank": "species"
+}
+},
+{
+"id": 369974016,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.8834973494,
+43.5476519663
+]
+},
+"positional_accuracy": 328,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-06-03",
+"uri": "https://www.inaturalist.org/observations/369974016",
+"taxon": {
+"name": "Rhinolophus",
+"preferred_common_name": "Подковоносы",
+"iconic_taxon_name": "Mammalia",
+"rank": "genus"
+}
+},
+{
+"id": 364596096,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9020256929,
+43.5057254734
+]
+},
+"positional_accuracy": 65,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-05-24",
+"uri": "https://www.inaturalist.org/observations/364596096",
+"taxon": {
+"name": "Arctictis binturong",
+"preferred_common_name": "Бинтуронг",
+"iconic_taxon_name": "Mammalia",
+"rank": "species"
+}
+},
+{
+"id": 358321901,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9221877218,
+43.5130595711
+]
+},
+"positional_accuracy": 122,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-04-29",
+"uri": "https://www.inaturalist.org/observations/358321901",
+"taxon": {
+"name": "Delphinus delphis ponticus",
+"preferred_common_name": "Черноморский дельфин-белобочка",
+"iconic_taxon_name": "Mammalia",
+"rank": "subspecies"
+}
+},
+{
+"id": 351366087,
+"geojson": {
+"type": "Point",
+"coordinates": [
+39.9336442277,
+43.4234514942
+]
+},
+"positional_accuracy": 244,
+"public_positional_accuracy": 27474,
+"obscured": true,
+"geoprivacy": null,
+"taxon_geoprivacy": "obscured",
+"observed_on": "2026-04-14",
+"uri": "https://www.inaturalist.org/observations/351366087",
+"taxon": {
+"name": "Phocoena phocoena relicta",
+"preferred_common_name": "Черноморская морская свинья",
+"iconic_taxon_name": "Mammalia",
+"rank": "subspecies"
+}
+}
+]
+}

@@ -1,0 +1,556 @@
+{
+"offset": 0,
+"limit": 30,
+"endOfRecords": false,
+"count": 17496,
+"results": [
+{
+"key": 5938080412,
+"species": "Anthus pratensis",
+"acceptedScientificName": "Anthus pratensis (Linnaeus, 1758)",
+"scientificName": "Anthus pratensis (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42299,
+"decimalLongitude": 39.927375,
+"eventDate": "2026-01-04T14:02",
+"year": 2026,
+"coordinateUncertaintyInMeters": 15.0,
+"issues": [
+"COORDINATE_ROUNDED",
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"TAXON_ID_NOT_FOUND"
+],
+"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+},
+{
+"key": 5938157163,
+"species": "Motacilla alba",
+"acceptedScientificName": "Motacilla alba Linnaeus, 1758",
+"scientificName": "Motacilla alba Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.421562,
+"decimalLongitude": 39.926603,
+"eventDate": "2026-01-04T13:40",
+"year": 2026,
+"coordinateUncertaintyInMeters": 15.0,
+"issues": [
+"COORDINATE_ROUNDED",
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"TAXON_ID_NOT_FOUND"
+],
+"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+},
+{
+"key": 5938188099,
+"species": "Phylloscopus collybita",
+"acceptedScientificName": "Phylloscopus collybita (Vieillot, 1817)",
+"scientificName": "Phylloscopus collybita (Vieillot, 1817)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.422965,
+"decimalLongitude": 39.927375,
+"eventDate": "2026-01-04T14:31",
+"year": 2026,
+"coordinateUncertaintyInMeters": 8.0,
+"issues": [
+"COORDINATE_ROUNDED",
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"TAXON_ID_NOT_FOUND"
+],
+"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+},
+{
+"key": 5938379891,
+"species": "Fringilla coelebs",
+"acceptedScientificName": "Fringilla coelebs Linnaeus, 1758",
+"scientificName": "Fringilla coelebs Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.421487,
+"decimalLongitude": 39.926435,
+"eventDate": "2026-01-04T13:40",
+"year": 2026,
+"coordinateUncertaintyInMeters": 15.0,
+"issues": [
+"COORDINATE_ROUNDED",
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"TAXON_ID_NOT_FOUND"
+],
+"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+},
+{
+"key": 5938569485,
+"species": "Anas platyrhynchos",
+"acceptedScientificName": "Anas platyrhynchos Linnaeus, 1758",
+"scientificName": "Anas platyrhynchos Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.423209,
+"decimalLongitude": 39.92792,
+"eventDate": "2026-01-04T13:37",
+"year": 2026,
+"coordinateUncertaintyInMeters": 8.0,
+"issues": [
+"COORDINATE_ROUNDED",
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"TAXON_ID_NOT_FOUND"
+],
+"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+},
+{
+"key": 5938619097,
+"species": "Erithacus rubecula",
+"acceptedScientificName": "Erithacus rubecula (Linnaeus, 1758)",
+"scientificName": "Erithacus rubecula (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.422874,
+"decimalLongitude": 39.927343,
+"eventDate": "2026-01-04T13:53",
+"year": 2026,
+"coordinateUncertaintyInMeters": 15.0,
+"issues": [
+"COORDINATE_ROUNDED",
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"TAXON_ID_NOT_FOUND"
+],
+"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+},
+{
+"key": 5938621953,
+"species": "Troglodytes troglodytes",
+"acceptedScientificName": "Troglodytes troglodytes (Linnaeus, 1758)",
+"scientificName": "Nannus troglodytes (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.422919,
+"decimalLongitude": 39.927424,
+"eventDate": "2026-01-04T14:30",
+"year": 2026,
+"coordinateUncertaintyInMeters": 8.0,
+"issues": [
+"COORDINATE_ROUNDED",
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"TAXON_ID_NOT_FOUND"
+],
+"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+},
+{
+"key": 5956717122,
+"species": "Aegithalos caudatus",
+"acceptedScientificName": "Aegithalos caudatus (Linnaeus, 1758)",
+"scientificName": "Aegithalos caudatus (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.51729,
+"decimalLongitude": 39.99559,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5956717194,
+"species": "Parus major",
+"acceptedScientificName": "Parus major Linnaeus, 1758",
+"scientificName": "Parus major Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.51907,
+"decimalLongitude": 40.0071,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5956717228,
+"species": "Turdus merula",
+"acceptedScientificName": "Turdus merula Linnaeus, 1758",
+"scientificName": "Turdus merula Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.51729,
+"decimalLongitude": 39.99559,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5956717263,
+"species": "Streptopelia decaocto",
+"acceptedScientificName": "Streptopelia decaocto (Frivaldszky, 1838)",
+"scientificName": "Streptopelia decaocto (Frivaldszky, 1838)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.51729,
+"decimalLongitude": 39.99559,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5956717345,
+"species": "Cyanistes caeruleus",
+"acceptedScientificName": "Cyanistes caeruleus (Linnaeus, 1758)",
+"scientificName": "Cyanistes caeruleus (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.51907,
+"decimalLongitude": 40.0071,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5956717406,
+"species": "Coccothraustes coccothraustes",
+"acceptedScientificName": "Coccothraustes coccothraustes (Linnaeus, 1758)",
+"scientificName": "Coccothraustes coccothraustes (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.5188,
+"decimalLongitude": 40.00061,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5956717445,
+"species": "Dryobates minor",
+"acceptedScientificName": "Dryobates minor (Linnaeus, 1758)",
+"scientificName": "Dendrocopos minor (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.51729,
+"decimalLongitude": 39.99559,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5956717479,
+"species": "Spinus spinus",
+"acceptedScientificName": "Spinus spinus (Linnaeus, 1758)",
+"scientificName": "Spinus spinus (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.51848,
+"decimalLongitude": 40.00794,
+"eventDate": "2026-01-07",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995559416,
+"species": "Larus cachinnans",
+"acceptedScientificName": "Larus cachinnans Pallas, 1811",
+"scientificName": "Larus cachinnans Pallas, 1811",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.426022,
+"decimalLongitude": 39.929278,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995560182,
+"species": "Carduelis carduelis",
+"acceptedScientificName": "Carduelis carduelis (Linnaeus, 1758)",
+"scientificName": "Carduelis carduelis (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42061,
+"decimalLongitude": 39.92581,
+"eventDate": "2026-01-05",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995560502,
+"species": "Phylloscopus collybita",
+"acceptedScientificName": "Phylloscopus collybita (Vieillot, 1817)",
+"scientificName": "Phylloscopus collybita (Vieillot, 1817)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42061,
+"decimalLongitude": 39.92582,
+"eventDate": "2026-01-05",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995560523,
+"species": "Podiceps nigricollis",
+"acceptedScientificName": "Podiceps nigricollis C.L.Brehm, 1831",
+"scientificName": "Podiceps nigricollis C.L.Brehm, 1831",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42059,
+"decimalLongitude": 39.92579,
+"eventDate": "2026-01-05",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995561233,
+"species": "Chroicocephalus ridibundus",
+"acceptedScientificName": "Chroicocephalus ridibundus (Linnaeus, 1766)",
+"scientificName": "Larus ridibundus Linnaeus, 1766",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42324,
+"decimalLongitude": 39.92735,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995561591,
+"species": "Hydrocoloeus minutus",
+"acceptedScientificName": "Hydrocoloeus minutus (Pallas, 1776)",
+"scientificName": "Larus minutus Pallas, 1776",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.421325,
+"decimalLongitude": 39.926583,
+"eventDate": "2026-01-05",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995561593,
+"species": "Carduelis carduelis",
+"acceptedScientificName": "Carduelis carduelis (Linnaeus, 1758)",
+"scientificName": "Carduelis carduelis (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42409,
+"decimalLongitude": 39.92778,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995561856,
+"species": "Motacilla alba",
+"acceptedScientificName": "Motacilla alba Linnaeus, 1758",
+"scientificName": "Motacilla alba Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42178,
+"decimalLongitude": 39.92648,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995561883,
+"species": "Fringilla coelebs",
+"acceptedScientificName": "Fringilla coelebs Linnaeus, 1758",
+"scientificName": "Fringilla coelebs Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.4241,
+"decimalLongitude": 39.92776,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995561909,
+"species": "Columba livia",
+"acceptedScientificName": "Columba livia J.F.Gmelin, 1789",
+"scientificName": "Columba livia J.F.Gmelin, 1789",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.4241,
+"decimalLongitude": 39.92777,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995561968,
+"species": "Podiceps cristatus",
+"acceptedScientificName": "Podiceps cristatus (Linnaeus, 1758)",
+"scientificName": "Podiceps cristatus (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42236,
+"decimalLongitude": 39.92683,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995562059,
+"species": "Passer domesticus",
+"acceptedScientificName": "Passer domesticus (Linnaeus, 1758)",
+"scientificName": "Passer domesticus (Linnaeus, 1758)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42408,
+"decimalLongitude": 39.92774,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995562088,
+"species": "Egretta garzetta",
+"acceptedScientificName": "Egretta garzetta (Linnaeus, 1766)",
+"scientificName": "Egretta garzetta (Linnaeus, 1766)",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42181,
+"decimalLongitude": 39.92648,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995562121,
+"species": "Anas platyrhynchos",
+"acceptedScientificName": "Anas platyrhynchos Linnaeus, 1758",
+"scientificName": "Anas platyrhynchos Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.42322,
+"decimalLongitude": 39.92733,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+},
+{
+"key": 5995562150,
+"species": "Anas platyrhynchos",
+"acceptedScientificName": "Anas platyrhynchos Linnaeus, 1758",
+"scientificName": "Anas platyrhynchos Linnaeus, 1758",
+"kingdom": "Animalia",
+"class": "Aves",
+"decimalLatitude": 43.4244,
+"decimalLongitude": 39.92789,
+"eventDate": "2026-01-08",
+"year": 2026,
+"coordinateUncertaintyInMeters": 150.0,
+"issues": [
+"CONTINENT_DERIVED_FROM_COORDINATES",
+"OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+],
+"datasetKey": "ba19fc1d-670c-426b-b99d-49f003792ac4"
+}
+],
+"facets": []
+}

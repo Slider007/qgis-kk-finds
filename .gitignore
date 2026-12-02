@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+/dist/
+/tests/_out/
+/tests/_profile/
+/tests/_out.log
+/tests/_full_check.log
+CLAUDE.local.md
+/tools/_raw/
+.private/
+symbology-style.db
