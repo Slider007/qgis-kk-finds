@@ -9,6 +9,7 @@ from qgis.core import (
     Qgis,
     QgsBlockingNetworkRequest,
     QgsCategorizedSymbolRenderer,
+    QgsClassificationJenks,
     QgsCoordinateReferenceSystem,
     QgsCoordinateTransform,
     QgsDistanceArea,
@@ -19,6 +20,8 @@ from qgis.core import (
     QgsFields,
     QgsFillSymbol,
     QgsGeometry,
+    QgsGradientColorRamp,
+    QgsGraduatedSymbolRenderer,
     QgsMarkerSymbol,
     QgsPalLayerSettings,
     QgsPointXY,
@@ -41,6 +44,7 @@ from qgis.core import (
     QgsVectorLayer,
     QgsVectorLayerSimpleLabeling,
 )
+from qgis.PyQt.QtGui import QColor
 from qgis.PyQt.QtCore import QCoreApplication, QMetaType, QUrl
 from qgis.PyQt.QtNetwork import QNetworkRequest
 
@@ -85,6 +89,9 @@ RANGE_FIELDS = [("kind", T.QString, 0, None), ("n", T.QString, 0, None), ("lat_n
                 ("kk2017", T.QString, 0, None), ("kk_cat", T.QString, 0, None), ("rf_cat", T.QString, 0, None),
                 ("name", T.QString, 0, None), ("rng_type", T.QString, 0, None), ("uch", T.QString, 0, None),
                 ("dist_m", T.Double, 12, 0)]
+GRID_FIELDS = [("cell", T.Int, 0, None), ("species", T.Int, 0, None), ("plants", T.Int, 0, None),
+               ("animals", T.Int, 0, None), ("kk_max", T.QString, 0, None), ("found", T.Int, 0, None),
+               ("names", T.QString, 0, None), ("uch", T.QString, 0, None), ("dist_m", T.Double, 12, 0)]
 
 
 class StylePostProcessor(QgsProcessingLayerPostProcessorInterface):
@@ -92,14 +99,40 @@ class StylePostProcessor(QgsProcessingLayerPostProcessorInterface):
 
     instances = []   # держать ссылки, иначе сборщик мусора удалит объект до вызова
 
-    def __init__(self, ranges=False):
+    def __init__(self, ranges=False, grid=False):
         super().__init__()
         self.ranges = ranges
+        self.grid = grid
 
     def postProcessLayer(self, layer, context, feedback):
         if not isinstance(layer, QgsVectorLayer):
             return
-        if self.ranges:
+        if self.grid:
+            # классы по фактическому разбросу: у крупных ареалов КК в клетке бывает и 60, и 110 видов
+            ren = QgsGraduatedSymbolRenderer("species")
+            ren.setSourceSymbol(QgsFillSymbol.createSimple({"outline_color": "120,120,120,255", "outline_width": "0.2"}))
+            ren.setClassificationMethod(QgsClassificationJenks())
+            ren.updateClasses(layer, 5)
+            ren.updateColorRamp(QgsGradientColorRamp(QColor(255, 237, 160), QColor(189, 0, 38)))
+            lo = None
+            for i, rng in enumerate(ren.ranges()):   # целые числа: следующий класс — со следующего числа
+                lo = math.ceil(rng.lowerValue()) if lo is None else lo
+                hi = math.floor(rng.upperValue())
+                ren.updateRangeLabel(i, "Видов КК в клетке: " + (str(lo) if lo == hi else "{}–{}".format(lo, hi)))
+                lo = hi + 1
+            layer.setRenderer(ren)
+            layer.setOpacity(0.6)
+            pal = QgsPalLayerSettings()
+            pal.fieldName = "species"
+            fmt = QgsTextFormat()
+            fmt.setSize(9)
+            pal.setFormat(fmt)
+            layer.setLabeling(QgsVectorLayerSimpleLabeling(pal))
+            layer.setLabelsEnabled(True)
+            layer.setMapTipTemplate('<b>Видов КК: [% "species" %]</b> (растений [% "plants" %], животных '
+                                    '[% "animals" %]); высшая категория ККК: [% coalesce("kk_max", "—") %]<br>'
+                                    'Подтверждено находками: [% "found" %]<br>[% replace("names", \'; \', \'<br>\') %]')
+        elif self.ranges:
             cats = []
             for kind, color, label in (("plants", "46,139,87", "растения"), ("animals", "230,126,34", "животные")):
                 # без заливки: на одну клетку сетки приходятся десятки видов, заливка копится в сплошной цвет
@@ -155,6 +188,7 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
     EDITION = "EDITION"
     OUTPUT = "OUTPUT"
     RANGES = "RANGES"
+    GRID = "GRID"
 
     def tr(self, s):
         return QCoreApplication.translate("FindsAlgorithm", s)
@@ -218,6 +252,9 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
             self.OUTPUT, self.tr("Находки"), Qgis.ProcessingSourceType.VectorPoint))
         self.addParameter(QgsProcessingParameterFeatureSink(
             self.RANGES, self.tr("Ареалы видов Красной книги КК"), Qgis.ProcessingSourceType.VectorPolygon,
+            optional=True, createByDefault=True))
+        self.addParameter(QgsProcessingParameterFeatureSink(
+            self.GRID, self.tr("Ареалы КК — сводка по клеткам"), Qgis.ProcessingSourceType.VectorPolygon,
             optional=True, createByDefault=True))
 
     # --- сеть -----------------------------------------------------------------------------------------
@@ -313,6 +350,65 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
         details.name, details.forceName, details.layerSortKey = name, True, order
         StylePostProcessor.instances.append(pp)   # держать ссылку до вызова
         details.setPostProcessor(pp)
+
+    @staticmethod
+    def _grid(sink, sp_geoms, uch, buffer_m, bbox, crs, utm, nearest, context):
+        """Ровная сетка по участкам с буфером (или охвату): в каждой клетке — виды КК, чьи ареалы ее покрывают."""
+        to_utm = QgsCoordinateTransform(crs, utm, context.transformContext())
+        if uch:
+            parts = []
+            for _, g in uch:
+                gu = QgsGeometry(g)
+                gu.transform(to_utm)
+                parts.append(gu.buffer(buffer_m, 8))
+            zone = QgsGeometry.unaryUnion(parts)
+        else:
+            zone = QgsGeometry.fromRect(QgsCoordinateTransform(WGS84, utm, context.transformContext())
+                                        .transformBoundingBox(bbox))
+        ext = zone.boundingBox()
+        # клетка — «круглое» значение, около 1/25 охвата
+        side = max(ext.width(), ext.height()) / 25
+        cell = next((c for c in (100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 50000) if c >= side), 100000)
+        index = QgsSpatialIndex(QgsSpatialIndex.Flag.FlagStoreFeatureGeometries)
+        for i, (g, *_) in enumerate(sp_geoms):
+            f = QgsFeature(i)
+            f.setGeometry(g)
+            index.addFeature(f)
+        back = QgsCoordinateTransform(utm, crs, context.transformContext())
+        x0 = math.floor(ext.xMinimum() / cell) * cell
+        y0 = math.floor(ext.yMinimum() / cell) * cell
+        n = 0
+        y = y0
+        while y < ext.yMaximum():
+            x = x0
+            while x < ext.xMaximum():
+                sq = QgsGeometry.fromRect(QgsRectangle(x, y, x + cell, y + cell))
+                x += cell
+                if not sq.intersects(zone):
+                    continue
+                sp = {}
+                for i in index.intersects(sq.boundingBox()):
+                    g, name, kind, cat, found = sp_geoms[i]
+                    if g.intersects(sq) and not g.touches(sq):
+                        sp[name] = (kind, cat, found)
+                if not sp:
+                    continue
+                n += 1
+                sq.transform(back)
+                num, d = nearest(sq) if uch else (None, None)
+                cats = sorted(v[1] for v in sp.values() if v[1])
+                out = QgsFeature(_fields(GRID_FIELDS))
+                out.setGeometry(sq)
+                for k, v in {"cell": n, "species": len(sp), "plants": sum(v[0] == "plants" for v in sp.values()),
+                             "animals": sum(v[0] == "animals" for v in sp.values()),
+                             "kk_max": cats[0] if cats else None, "found": sum(v[2] for v in sp.values()),
+                             "names": "; ".join(nm + (" — " + v[1] if v[1] else "") + (" (найден)" if v[2] else "")
+                                                for nm, v in sorted(sp.items(), key=lambda i: (i[1][1] or "9", i[0]))),
+                             "uch": num, "dist_m": None if d is None else round(d)}.items():
+                    out[k] = v
+                sink.addFeature(out, QgsFeatureSink.Flag.FastInsert)
+            y += cell
+        return n
 
     # --- расчет ---------------------------------------------------------------------------------------
     def processAlgorithm(self, parameters, context, feedback):
@@ -415,6 +511,7 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
         if sink is None:
             raise QgsProcessingException(self.invalidSinkError(parameters, self.OUTPUT))
         kept = red = shifted = 0
+        found_keys = set()
         for n, r in enumerate(recs):
             if feedback.isCanceled():
                 break
@@ -434,6 +531,10 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
             sink.addFeature(f, QgsFeatureSink.Flag.FastInsert)
             kept += 1
             red += listed
+            if listed and not r["obscured"]:   # вид КК встречен у участка — для сводки по клеткам
+                kk = book.find(*r["names"]).get(edition)
+                if kk:
+                    found_keys.add(core.key(kk["lat"]))
             shifted += bool(r["obscured"])
             if n % 500 == 0:
                 feedback.setProgress(80 + 15 * n / max(len(recs), 1))
@@ -446,7 +547,14 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
         # ареалы КК
         rsink, rdest = self.parameterAsSink(parameters, self.RANGES, context, _fields(RANGE_FIELDS),
                                             Qgis.WkbType.MultiPolygon, crs)
-        if rsink is not None:
+        gsink, gdest = self.parameterAsSink(parameters, self.GRID, context, _fields(GRID_FIELDS),
+                                            Qgis.WkbType.MultiPolygon, crs)
+        # ареалы для сводки — в UTM по центру охвата: сетка клеток в метрах
+        zone = 32600 + int((bbox.center().x() + 180) // 6) + 1 + (100 if bbox.center().y() < 0 else 0)
+        utm = QgsCoordinateReferenceSystem("EPSG:{}".format(zone))
+        to_utm = QgsCoordinateTransform(crs, utm, context.transformContext())
+        sp_geoms = []   # (геометрия в UTM, название, kind, категория ККК, найден ли у участка)
+        if rsink is not None or gsink is not None:
             opts = QgsVectorLayer.LayerOptions(context.transformContext())
             opts.forceReadOnly = True   # иначе GDAL в QGIS 3.40 пишет в файл модуля при каждом запуске
             rl = QgsVectorLayer(os.path.join(PLUGIN_DIR, "ranges.gpkg") + "|layername=ranges", "ranges", "ogr", opts)
@@ -477,12 +585,24 @@ class FindsAlgorithm(QgsProcessingAlgorithm):
                         "kk_cat": kk["cat"] if kk else None, "rf_cat": rf["cat"] if rf else None}
                 for name, *_ in RANGE_FIELDS:
                     out[name] = vals[name] if name in vals else f[name]
-                if rsink.addFeature(out, QgsFeatureSink.Flag.FastInsert):
+                if rsink is not None and rsink.addFeature(out, QgsFeatureSink.Flag.FastInsert):
                     nr += 1
+                gu = QgsGeometry(g)
+                gu.transform(to_utm)
+                sp_geoms.append((gu, f["ru_name"] or f["lat_name"], f["kind"], vals["kk_cat"],
+                                 bool(kk) and core.key(kk["lat"]) in found_keys))
+        if rsink is not None:
             feedback.pushInfo(self.tr("Контуров ареалов КК: {}.").format(nr))
             if context.willLoadLayerOnCompletion(rdest):
                 self._on_load(context, rdest, self.tr("Ареалы видов Красной книги КК"), 1,
                               StylePostProcessor(ranges=True))
             results[self.RANGES] = rdest
+        if gsink is not None:
+            n = self._grid(gsink, sp_geoms, uch, buffer_m, bbox, crs, utm, nearest, context)
+            feedback.pushInfo(self.tr("Клеток со сводкой ареалов: {}.").format(n))
+            if context.willLoadLayerOnCompletion(gdest):
+                self._on_load(context, gdest, self.tr("Ареалы КК — сводка по клеткам"), 0,
+                              StylePostProcessor(grid=True))
+            results[self.GRID] = gdest
         feedback.setProgress(100)
         return results

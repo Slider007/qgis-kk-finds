@@ -207,7 +207,7 @@ class AlgorithmTest(unittest.TestCase):
     def run_alg(self, **kw):
         params = {"AREAS": self.areas, "UCH_FIELD": "uch", "BUFFER": 1000, "INAT": True, "GBIF": True,
                   "PLANTS": True, "RED_PLANTS": True, "ANIMALS": True, "RED_ANIMALS": True, "EDITION": 1,
-                  "OUTPUT": "memory:", "RANGES": "memory:"}
+                  "OUTPUT": "memory:", "RANGES": "memory:", "GRID": None}
         params.update(kw)
         return processing.run(ALG, params)
 
@@ -266,6 +266,28 @@ class AlgorithmTest(unittest.TestCase):
             lyr = res["RANGES"] if not isinstance(res["RANGES"], str) else QgsVectorLayer(res["RANGES"], "r", "ogr")
             longest = max(len(f["kk2017"] or "") for f in lyr.getFeatures())
             self.assertGreater(longest, 30, dest)
+
+    def test_ranges_grid(self):
+        """Сводка: ровная сетка у участков, в клетке — виды, чьи ареалы ее покрывают."""
+        res = self.run_alg(GRID="memory:")
+        ranges, grid = res["RANGES"], res["GRID"]
+        self.assertGreater(grid.featureCount(), 0)
+        rs = [(f.geometry(), f["ru_name"] or f["lat_name"]) for f in ranges.getFeatures()]
+        for f in grid.getFeatures():
+            inner = f.geometry().buffer(-1e-9, 2)   # без касаний по краю
+            expect = {nm for g, nm in rs if g.intersects(inner)}
+            self.assertEqual(f["species"], len(expect))
+            self.assertEqual(f["species"], f["plants"] + f["animals"])
+            self.assertLessEqual(f["found"], f["species"])
+            self.assertEqual(len(f["names"].split("; ")), f["species"])
+        finds_algorithm.StylePostProcessor(grid=True).postProcessLayer(grid, None, None)
+        self.assertEqual(grid.renderer().classAttribute(), "species")
+        rngs = grid.renderer().ranges()
+        self.assertTrue(rngs)
+        lo = min(f["species"] for f in grid.getFeatures())
+        hi = max(f["species"] for f in grid.getFeatures())
+        self.assertAlmostEqual(rngs[0].lowerValue(), lo)    # классы по фактическому разбросу
+        self.assertAlmostEqual(rngs[-1].upperValue(), hi)
 
     def test_ranges_style_colors(self):
         """Ареалы — зеленые/оранжевые контуры без заливки (#rrggbbaa Qt читал как #aarrggbb, заливка копилась)."""
